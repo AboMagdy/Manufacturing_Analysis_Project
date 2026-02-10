@@ -1,0 +1,179 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "dim_measure.total_machine_working_current": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim measure",
+			          "ConceptualProperty": "total machine working current"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Current": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_measure.total_machine_working_previous": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim measure",
+			          "ConceptualProperty": "total machine working previous"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Previous": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_measure.total_machine_working__change": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim measure",
+			          "ConceptualProperty": "total machine working % change"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% change": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_measure.parts_overview_total_parts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim measure",
+			          "ConceptualProperty": "parts overview total parts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Parts": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_measure.parts_overview_good_parts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim measure",
+			          "ConceptualProperty": "parts overview good parts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Good Parts": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_measure.parts_overview_bad_parts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim measure",
+			          "ConceptualProperty": "parts overview bad parts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Bad Parts": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fact.simpletable_fact_67": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact",
+			          "ConceptualProperty": "simpletable_fact_67"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Reasons": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fact.simpletable_fact_68": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact",
+			          "ConceptualProperty": "simpletable_fact_68"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Count": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

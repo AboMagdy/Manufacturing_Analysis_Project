@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Manufacturing Analysis Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ab82a48e-4cb2-4d8b-86b9-d1ec875e71d6"
+  }
+}

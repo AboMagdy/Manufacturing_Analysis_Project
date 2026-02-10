@@ -1,0 +1,27 @@
+{
+  "name": "Mokkup",
+  "dataColors": [
+    "#7D3913",
+    "#E28653",
+    "#FFB993",
+    "#FFDD99",
+    "#F1B52B",
+    "#DE9E0B",
+    "#DD5C5B",
+    "#FF8B8A",
+    "#FFC2C1",
+    "#FFB278",
+    "#FF8B35",
+    "#F1761E",
+    "#C9462A",
+    "#C20000",
+    "#800000"
+  ],
+  "good": "#1AAB40",
+  "neutral": "#D9B300",
+  "bad": "#D64554",
+  "maximum": "#118DFF",
+  "center": "#D9B300",
+  "minimum": "#DEEFFF",
+  "null": "#FF7F48"
+}

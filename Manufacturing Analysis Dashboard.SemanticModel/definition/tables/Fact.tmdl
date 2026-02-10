@@ -1,0 +1,112 @@
+table Fact
+	lineageTag: q9758lle-v3fg-yp17-7nlt-kabanw5fy1gt
+
+	column 'Production stages count_funnel_id'
+		dataType: int64
+		formatString: 0
+		lineageTag: opf7t1pq-8voi-adpm-2uot-dj1rs4nxm36u
+		summarizeBy: sum
+		sourceColumn: Production stages count_funnel_id
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column funnel_fact_9
+		dataType: int64
+		formatString: 0
+		lineageTag: uzn3ahbh-1h5z-y1vq-zea5-4b4ba0sxg0ki
+		summarizeBy: sum
+		sourceColumn: funnel_fact_9
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column linechart_id_18
+		dataType: int64
+		formatString: 0
+		lineageTag: e99uqpce-hnjq-kk7o-iznp-q35lrrhj9rnf
+		summarizeBy: sum
+		sourceColumn: linechart_id_18
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column total_parts
+		dataType: double
+		formatString: 0.00
+		lineageTag: xce7e5t0-5qsn-tug4-vwdr-vnye92cjpabh
+		summarizeBy: sum
+		sourceColumn: total_parts
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column good_parts
+		dataType: double
+		formatString: 0.00
+		lineageTag: fdi4z1z7-hico-hufz-r4p8-kj0qiy0bly20
+		summarizeBy: sum
+		sourceColumn: good_parts
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column bad_parts
+		dataType: double
+		formatString: 0.00
+		lineageTag: idp15tqa-9bxz-jels-4hu4-hwejvops5vbo
+		summarizeBy: sum
+		sourceColumn: bad_parts
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column simpletable_fact_67
+		dataType: string
+		lineageTag: arnrruwc-dqow-82vn-nojk-4s4br4ojx06r
+		summarizeBy: sum
+		sourceColumn: simpletable_fact_67
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column simpletable_fact_68
+		dataType: string
+		lineageTag: r3yy1xa0-s2qf-q8ov-suu3-iwod7hnigtes
+		summarizeBy: sum
+		sourceColumn: simpletable_fact_68
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Hour_filter_id
+		dataType: int64
+		formatString: 0
+		lineageTag: tu3sencn-lvkb-7mz2-9z7r-5e6ykwka3kxs
+		summarizeBy: sum
+		sourceColumn: Hour_filter_id
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Fact = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("VVLJTsNADP0VK+cK0Sxd7oDEN1QcTOK0o2YWPBOq/j22Q0uREtua5S32HA7VulpV+3XXbCVr3TxL6DSsNbzQSH1x3wR99CkGCiUDU0+yNMDI0UOeU5occX6ym3a1+lgdqlqqXVPvd5K1bnWr7nRfwytz5AzDzC4coZwIMGfyn9MVEseecl4Jdn+SZXChjyy0BUZXip6PDDi5Y/CiSLEXcONtVMd6b7zNja29W3pDN81MGUoET1TgaxakchWHoXCcIBcMA/Jw1+ZCTtqFGNRiay1qjKrVatduNeu/sS2zqI7fc56F6OLKCRL2ZzwK3IMrL0YTMWQSBYupCT9Ja2MyvUakkPVmY/h3O51W6vIFPR7pJjefXEq/cIVRxEcueJPf7O6gmkWzQj/fxC+6Aw4kbSmkAC4Y2Pg3HxFIcIl8lqnDRDjYBKWdTnp3JnsJ9bb7z/P4vX7NLunowOM0zsGa+/gUPIZ5xL4sK7/v4cn0LfI/fgA=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Production stages count_funnel_id = _t , funnel_fact_9 = _t , linechart_id_18 = _t , total_parts = _t , good_parts = _t , bad_parts = _t , simpletable_fact_67 = _t , simpletable_fact_68 = _t , Hour_filter_id = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Production stages count_funnel_id", Int64.Type}, {"funnel_fact_9", Int64.Type}, {"linechart_id_18", Int64.Type}, {"total_parts", type number}, {"good_parts", type number}, {"bad_parts", type number}, {"simpletable_fact_67", type text}, {"simpletable_fact_68", type text}, {"Hour_filter_id", Int64.Type}}),
+				    #"Added Index" = Table.AddIndexColumn(#"Changed Type", "Index", 1, 1, Int64.Type)
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

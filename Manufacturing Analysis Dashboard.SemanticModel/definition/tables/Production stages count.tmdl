@@ -1,0 +1,35 @@
+table 'Production stages count'
+	lineageTag: xgkl70n7-639a-i77h-uyof-rn189iwlmjh0
+
+	column 'Production stages count_funnel_id'
+		dataType: int64
+		formatString: 0
+		lineageTag: 100uizpn-oo2d-yvy4-byjw-jz7zfpgwplvp
+		summarizeBy: sum
+		sourceColumn: Production stages count_funnel_id
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column funnel
+		dataType: string
+		lineageTag: mr8bxcwk-qz7o-ylpf-wjtp-fvexnnzkqasp
+		summarizeBy: none
+		sourceColumn: funnel
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition 'Production stages count' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("Hck7CoAwDADQq5TMLv4OIM6Cn7F0iBI0WNtiI+LtLV3f0xpKKGDGVw0odDNaNdNGHARMoaFK2fsreEdOVBcjXav9ctWppgcty6d67+T2NnuTfMTtxJ3dnqVNshwcQgbzAw==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Production stages count_funnel_id = _t, funnel = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Production stages count_funnel_id", Int64.Type}, {"funnel", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

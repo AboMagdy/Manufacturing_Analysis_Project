@@ -1,0 +1,24 @@
+table Show
+	lineageTag: lbit1k4c-xzcx-0pb9-npxm-6eryiux8jime
+
+	column show
+		dataType: string
+		lineageTag: 2opksw27-kjoo-z40c-g1n6-uida7d36darb
+		summarizeBy: none
+		sourceColumn: show
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Show = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WCskvUDBXitWBsAxNlWJjAQ==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [show = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"show", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

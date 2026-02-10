@@ -1,0 +1,35 @@
+table 'X label9'
+	lineageTag: wa7qw8vj-20sn-y48m-ehf5-ubwt4wx1aj7p
+
+	column linechart_id_18
+		dataType: int64
+		formatString: 0
+		lineageTag: ion3fc52-gfq4-wr9f-5ise-rtijxmfqhbmy
+		summarizeBy: sum
+		sourceColumn: linechart_id_18
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column linechart
+		dataType: string
+		lineageTag: gtzfdbxu-lyxm-wz69-lzq1-rq8wzey0nc6d
+		summarizeBy: none
+		sourceColumn: linechart
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition 'X label9' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WMlTSUfJKzFMwMlaK1YlWMgJy3VKTYFxjINc3sQjGNQFyHQvgXFOwbCWMawYyqhRiVCwA", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [linechart_id_18 = _t, linechart = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"linechart_id_18", Int64.Type}, {"linechart", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

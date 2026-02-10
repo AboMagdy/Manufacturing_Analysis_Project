@@ -1,0 +1,8 @@
+relationship g78mthf6-gybd-pcuu-udwr-13kka03yj6n8
+	fromColumn: Fact.'Production stages count_funnel_id'
+	toColumn: 'Production stages count'.'Production stages count_funnel_id'
+
+relationship w4uocqzi-xox0-4qgy-8z4x-f4783v74ded3
+	fromColumn: Fact.linechart_id_18
+	toColumn: 'X label9'.linechart_id_18
+
